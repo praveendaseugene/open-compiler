@@ -8,43 +8,43 @@
   <style>
     /* ========== THEME VARIABLES ========== */
     :root {
-      /* LIGHT MODE (fallback, but default will be dark) */
-      --bg-body: #f0f2f5;
-      --bg-compiler: #ffffff;
-      --bg-toolbar: #e8ecf0;
-      --bg-editor-panel: #ffffff;
-      --bg-panel-header: #f0f4f8;
-      --bg-editor: #ffffff;
-      --bg-preview-panel: #ffffff;
-      --bg-preview-header: #f0f4f8;
-      --bg-modal: #ffffff;
-      --bg-modal-overlay: rgba(0, 0, 0, 0.4);
-      --border: #d0d7de;
-      --border-light: #e0e5ea;
-      --text-primary: #1e2b3a;
-      --text-secondary: #5a6578;
-      --text-muted: #8a94a6;
-      --accent: #2563eb;
-      --accent-hover: #3b82f6;
-      --accent-text: #ffffff;
-      --resizer-bg: #d0d7de;
-      --resizer-hover: #2563eb;
-      --scrollbar-track: #f0f2f5;
-      --scrollbar-thumb: #c0c8d2;
-      --btn-bg: #e8ecf0;
-      --btn-hover: #d0d7de;
-      --btn-text: #1e2b3a;
-      --search-bg: #ffffff;
-      --search-border: #d0d7de;
-      --search-text: #1e2b3a;
-      --search-placeholder: #8a94a6;
-      --danger: #dc2626;
-      --danger-hover: #ef4444;
-      --placeholder: #b0b8c4;
+      --bg-body: #0b0b14;
+      --bg-compiler: #14141f;
+      --bg-toolbar: #1e1e2f;
+      --bg-editor-panel: #1e1e2f;
+      --bg-panel-header: #252539;
+      --bg-editor: #1e1e2f;
+      --bg-preview-panel: #1e1e2f;
+      --bg-preview-header: #252539;
+      --bg-modal: #1e1e2f;
+      --bg-modal-overlay: rgba(0, 0, 0, 0.7);
+      --border: #2a2a40;
+      --border-light: #2f2f45;
+      --text-primary: #cdd6f4;
+      --text-secondary: #a6adc8;
+      --text-muted: #7f849c;
+      --accent: #89b4fa;
+      --accent-hover: #a0c4ff;
+      --accent-text: #0b0b14;
+      --resizer-bg: #2a2a40;
+      --resizer-hover: #89b4fa;
+      --scrollbar-track: #1a1a2a;
+      --scrollbar-thumb: #3a3a55;
+      --btn-bg: #2a2a40;
+      --btn-hover: #3a3a55;
+      --btn-text: #cdd6f4;
+      --search-bg: #2a2a40;
+      --search-border: #3a3a55;
+      --search-text: #e0e0f0;
+      --search-placeholder: #6c6f8c;
+      --danger: #f38ba8;
+      --danger-hover: #f5a3b8;
+      --placeholder: #4a4a66;
       --editor-font-size: 13px;
     }
 
-    body.dark {
+    /* Midnight Blue (default) */
+    body.skin-midnight {
       --bg-body: #0b0b14;
       --bg-compiler: #14141f;
       --bg-toolbar: #1e1e2f;
@@ -79,6 +79,114 @@
       --placeholder: #4a4a66;
     }
 
+    /* Dark (black background) */
+    body.skin-dark {
+      --bg-body: #000000;
+      --bg-compiler: #0a0a0a;
+      --bg-toolbar: #111111;
+      --bg-editor-panel: #111111;
+      --bg-panel-header: #1a1a1a;
+      --bg-editor: #111111;
+      --bg-preview-panel: #111111;
+      --bg-preview-header: #1a1a1a;
+      --bg-modal: #111111;
+      --bg-modal-overlay: rgba(0, 0, 0, 0.85);
+      --border: #222222;
+      --border-light: #2a2a2a;
+      --text-primary: #e0e0e0;
+      --text-secondary: #a0a0a0;
+      --text-muted: #707070;
+      --accent: #89b4fa;
+      --accent-hover: #a0c4ff;
+      --accent-text: #000000;
+      --resizer-bg: #222222;
+      --resizer-hover: #89b4fa;
+      --scrollbar-track: #0a0a0a;
+      --scrollbar-thumb: #333333;
+      --btn-bg: #1a1a1a;
+      --btn-hover: #2a2a2a;
+      --btn-text: #e0e0e0;
+      --search-bg: #1a1a1a;
+      --search-border: #333333;
+      --search-text: #e0e0e0;
+      --search-placeholder: #666666;
+      --danger: #f38ba8;
+      --danger-hover: #f5a3b8;
+      --placeholder: #4a4a4a;
+    }
+
+    /* Light */
+    body.skin-light {
+      --bg-body: #f0f2f5;
+      --bg-compiler: #ffffff;
+      --bg-toolbar: #e8ecf0;
+      --bg-editor-panel: #ffffff;
+      --bg-panel-header: #f0f4f8;
+      --bg-editor: #ffffff;
+      --bg-preview-panel: #ffffff;
+      --bg-preview-header: #f0f4f8;
+      --bg-modal: #ffffff;
+      --bg-modal-overlay: rgba(0, 0, 0, 0.4);
+      --border: #d0d7de;
+      --border-light: #e0e5ea;
+      --text-primary: #1e2b3a;
+      --text-secondary: #5a6578;
+      --text-muted: #8a94a6;
+      --accent: #2563eb;
+      --accent-hover: #3b82f6;
+      --accent-text: #ffffff;
+      --resizer-bg: #d0d7de;
+      --resizer-hover: #2563eb;
+      --scrollbar-track: #f0f2f5;
+      --scrollbar-thumb: #c0c8d2;
+      --btn-bg: #e8ecf0;
+      --btn-hover: #d0d7de;
+      --btn-text: #1e2b3a;
+      --search-bg: #ffffff;
+      --search-border: #d0d7de;
+      --search-text: #1e2b3a;
+      --search-placeholder: #8a94a6;
+      --danger: #dc2626;
+      --danger-hover: #ef4444;
+      --placeholder: #b0b8c4;
+    }
+
+    /* Dark Grey */
+    body.skin-darkgrey {
+      --bg-body: #1e1e1e;
+      --bg-compiler: #2a2a2a;
+      --bg-toolbar: #333333;
+      --bg-editor-panel: #2a2a2a;
+      --bg-panel-header: #3a3a3a;
+      --bg-editor: #2a2a2a;
+      --bg-preview-panel: #2a2a2a;
+      --bg-preview-header: #3a3a3a;
+      --bg-modal: #2a2a2a;
+      --bg-modal-overlay: rgba(0, 0, 0, 0.7);
+      --border: #444444;
+      --border-light: #4a4a4a;
+      --text-primary: #e8e8e8;
+      --text-secondary: #b0b0b0;
+      --text-muted: #808080;
+      --accent: #89b4fa;
+      --accent-hover: #a0c4ff;
+      --accent-text: #1e1e1e;
+      --resizer-bg: #444444;
+      --resizer-hover: #89b4fa;
+      --scrollbar-track: #222222;
+      --scrollbar-thumb: #555555;
+      --btn-bg: #3a3a3a;
+      --btn-hover: #4a4a4a;
+      --btn-text: #e8e8e8;
+      --search-bg: #3a3a3a;
+      --search-border: #555555;
+      --search-text: #e8e8e8;
+      --search-placeholder: #888888;
+      --danger: #f38ba8;
+      --danger-hover: #f5a3b8;
+      --placeholder: #6a6a6a;
+    }
+
     /* ========== BASE ========== */
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -90,7 +198,6 @@
       align-items: center;
       min-height: 100vh;
       padding: 0;
-      transition: background 0.25s ease;
       overflow: hidden;
     }
 
@@ -104,7 +211,6 @@
       flex-direction: column;
       overflow: hidden;
       border: 1px solid var(--border);
-      border-radius: 0;
     }
 
     /* ========== TOOLBAR ========== */
@@ -196,14 +302,13 @@
       display: flex; flex-direction: column;
       background: var(--bg-editor-panel);
       min-width: 0; min-height: 0; overflow: hidden;
-      position: relative; transition: flex 0.1s ease;
+      position: relative;
     }
     .layout.vertical .editor-panel { flex: 1; border-bottom: 1px solid var(--border); }
     .layout.vertical .editor-panel:last-child { border-bottom: none; }
     .layout.horizontal .editor-panel { flex: 1; border-right: 1px solid var(--border); }
     .layout.horizontal .editor-panel:last-child { border-right: none; }
 
-    /* collapsed editor panel */
     .editor-panel.collapsed {
       flex: 0 0 30px !important;
       min-height: 30px !important; max-height: 30px !important;
@@ -217,7 +322,6 @@
     .editor-panel.collapsed .panel-header { border-bottom: none; }
     .editor-panel.collapsed textarea { display: none; }
 
-    /* panel header */
     .panel-header {
       display: flex; align-items: center; justify-content: space-between;
       padding: 3px 8px; background: var(--bg-panel-header);
@@ -239,7 +343,6 @@
     }
     .panel-header .collapse-btn:hover { background: var(--btn-hover); color: var(--text-primary); }
 
-    /* editor textarea */
     .editor-panel textarea {
       width: 100%; flex: 1; background: var(--bg-editor);
       border: none; outline: none; color: var(--text-primary);
@@ -260,24 +363,22 @@
       display: flex; flex-direction: column;
       background: var(--bg-preview-panel);
       min-width: 0; min-height: 0; overflow: hidden;
-      transition: flex 0.1s ease;
     }
     .layout.vertical .preview-panel {
-      width: 420px; min-width: 30px; max-width: 90%;
+      width: 420px; min-width: 30px;
       border-left: 2px solid var(--border); flex-shrink: 0;
     }
     .layout.vertical.preview-left .preview-panel {
       border-left: none; border-right: 2px solid var(--border);
     }
     .layout.horizontal .preview-panel {
-      height: 320px; min-height: 30px; max-height: 90%;
+      height: 320px; min-height: 30px;
       border-top: 2px solid var(--border); flex-shrink: 0;
     }
     .layout.horizontal.preview-top .preview-panel {
       border-top: none; border-bottom: 2px solid var(--border);
     }
 
-    /* collapsed preview panel */
     .preview-panel.collapsed {
       flex: 0 0 30px !important;
       min-height: 30px !important; max-height: 30px !important;
@@ -295,7 +396,6 @@
     .preview-panel.collapsed .preview-frame { display: none; }
     .preview-panel.collapsed .preview-header .collapse-btn i { transform: rotate(180deg); }
 
-    /* preview header */
     .preview-header {
       display: flex; align-items: center; justify-content: space-between;
       padding: 3px 8px; background: var(--bg-preview-header);
@@ -417,7 +517,7 @@
     .btn-danger:disabled { opacity: 0.4; cursor: not-allowed; }
 
     /* settings modal */
-    .settings-modal .modal { max-width: 380px; }
+    .settings-modal .modal { max-width: 400px; }
     .settings-modal .modal h3 i { color: var(--accent); }
     .settings-row {
       display: flex; align-items: center; justify-content: space-between;
@@ -435,6 +535,48 @@
       color: var(--text-secondary); font-size: 0.75rem;
       min-width: 40px; text-align: right;
     }
+
+    /* skin selector */
+    .skin-selector {
+      display: flex; flex-direction: column; gap: 8px;
+      margin-bottom: 14px;
+    }
+    .skin-selector > label {
+      color: var(--text-primary); font-size: 0.8rem;
+      margin-bottom: 0; cursor: default;
+    }
+    .skin-options {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+    .skin-option {
+      display: flex; align-items: center; gap: 8px;
+      background: var(--btn-bg);
+      border: 2px solid transparent;
+      border-radius: 6px;
+      padding: 7px 10px;
+      cursor: pointer;
+      font-size: 0.75rem;
+      color: var(--btn-text);
+      transition: 0.15s;
+      text-align: left;
+    }
+    .skin-option:hover { background: var(--btn-hover); }
+    .skin-option.active {
+      border-color: var(--accent);
+      background: var(--btn-hover);
+    }
+    .skin-swatch {
+      width: 18px; height: 18px;
+      border-radius: 4px;
+      border: 1px solid rgba(128,128,128,0.5);
+      flex-shrink: 0;
+    }
+    .swatch-midnight { background: #14141f; }
+    .swatch-dark { background: #000000; }
+    .swatch-light { background: #ffffff; }
+    .swatch-darkgrey { background: #2a2a2a; }
+
     .settings-about-btn {
       background: var(--btn-bg); border: 1px solid var(--border);
       color: var(--btn-text); padding: 6px 12px;
@@ -458,6 +600,33 @@
     }
     .theme-toggle:hover { background: var(--btn-hover); }
 
+    /* ========== AUTO RUN TOGGLE ========== */
+    .autorun-toggle {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--btn-bg); border: 1px solid var(--border);
+      color: var(--btn-text); padding: 4px 8px 4px 10px;
+      border-radius: 4px; font-size: 0.72rem; cursor: pointer;
+      user-select: none; transition: 0.15s;
+    }
+    .autorun-toggle:hover { background: var(--btn-hover); }
+    .autorun-toggle .toggle-track {
+      position: relative; width: 28px; height: 15px;
+      background: var(--border); border-radius: 10px;
+      transition: background 0.2s; flex-shrink: 0;
+    }
+    .autorun-toggle .toggle-thumb {
+      position: absolute; top: 2px; left: 2px;
+      width: 11px; height: 11px; border-radius: 50%;
+      background: var(--text-secondary);
+      transition: transform 0.2s, background 0.2s;
+    }
+    .autorun-toggle.on .toggle-track { background: var(--accent); }
+    .autorun-toggle.on .toggle-thumb {
+      transform: translateX(13px);
+      background: var(--accent-text);
+    }
+    .autorun-toggle.on { border-color: var(--accent); }
+
     /* ========== MOBILE RESPONSIVE ========== */
     @media (max-width: 768px) {
       .toolbar { padding: 6px 8px; gap: 4px; }
@@ -468,6 +637,8 @@
       .layout-toggle button span { display: none; }
       .theme-toggle { padding: 4px 6px; font-size: 0.7rem; }
       .theme-toggle span { display: none; }
+      .autorun-toggle { padding: 4px 6px; font-size: 0.65rem; }
+      .autorun-toggle .toggle-label { display: none; }
 
       .layout.vertical .preview-panel { width: 100% !important; max-width: 100%; }
       .layout.vertical { flex-direction: column; }
@@ -484,6 +655,7 @@
       .editor-search input { width: 80px; }
 
       .modal { padding: 16px 18px; max-width: 95%; }
+      .skin-options { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 480px) {
@@ -498,7 +670,7 @@
     .hidden { display: none !important; }
   </style>
 </head>
-<body class="dark">
+<body class="skin-midnight">
   <div class="compiler">
     <!-- Toolbar -->
     <div class="toolbar">
@@ -517,6 +689,10 @@
         </button>
       </div>
       <div class="toolbar-right">
+        <div class="autorun-toggle" id="autoRunToggle" title="Auto run on every update">
+          <span class="toggle-label">Auto Run</span>
+          <span class="toggle-track"><span class="toggle-thumb"></span></span>
+        </div>
         <button class="theme-toggle" id="themeToggle" title="Toggle light/dark mode">
           <i class="fas fa-moon"></i> <span id="themeLabel">Dark</span>
         </button>
@@ -655,11 +831,31 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
   <div class="modal-overlay settings-modal" id="settingsModal">
     <div class="modal">
       <h3><i class="fas fa-cog"></i> Settings</h3>
+
       <div class="settings-row">
         <label>Editor font size</label>
         <input type="range" id="fontSizeSlider" min="10" max="24" value="13" step="1">
         <span class="size-value" id="fontSizeValue">13px</span>
       </div>
+
+      <div class="skin-selector">
+        <label>Compiler skin</label>
+        <div class="skin-options" id="skinOptions">
+          <button class="skin-option active" data-skin="midnight">
+            <span class="skin-swatch swatch-midnight"></span> Midnight Blue
+          </button>
+          <button class="skin-option" data-skin="dark">
+            <span class="skin-swatch swatch-dark"></span> Dark
+          </button>
+          <button class="skin-option" data-skin="light">
+            <span class="skin-swatch swatch-light"></span> Light
+          </button>
+          <button class="skin-option" data-skin="darkgrey">
+            <span class="skin-swatch swatch-darkgrey"></span> Dark Grey
+          </button>
+        </div>
+      </div>
+
       <div class="settings-row" style="margin-bottom: 8px;">
         <button class="settings-about-btn" id="aboutBtn">
           <i class="fas fa-info-circle"></i> About Open Compiler
@@ -687,7 +883,7 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
     (function() {
       'use strict';
 
-      // ----- DOM refs -----
+      // ========== DOM REFS ==========
       const layout = document.getElementById('layout');
       const editors = document.getElementById('editors');
       const previewPanel = document.getElementById('previewPanel');
@@ -707,6 +903,7 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
       const themeToggle = document.getElementById('themeToggle');
       const themeLabel = document.getElementById('themeLabel');
       const settingsBtn = document.getElementById('settingsBtn');
+      const autoRunToggle = document.getElementById('autoRunToggle');
 
       const resetModal = document.getElementById('resetModal');
       const resetConfirmCheckbox = document.getElementById('resetConfirmCheckbox');
@@ -718,6 +915,7 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
       const fontSizeSlider = document.getElementById('fontSizeSlider');
       const fontSizeValue = document.getElementById('fontSizeValue');
       const aboutBtn = document.getElementById('aboutBtn');
+      const skinOptions = document.getElementById('skinOptions');
 
       const aboutModal = document.getElementById('aboutModal');
       const aboutCloseBtn = document.getElementById('aboutCloseBtn');
@@ -732,45 +930,80 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
         js: { bar: document.getElementById('searchJs'), editor: jsEditor }
       };
 
-      // ----- default code -----
+      // ========== DEFAULT CODE ==========
       const defaultHTML = htmlEditor.value;
       const defaultCSS = cssEditor.value;
       const defaultJS = jsEditor.value;
 
-      // ----- state -----
+      // ========== STATE ==========
       let currentLayout = 'vertical';
       let previewSwapped = false;
+      let autoRunEnabled = false;
+      let autoRunTimer = null;
       const collapsedPanels = {
         html: false,
-        css: true,   // CSS collapsed by default
-        js: true,    // JS collapsed by default
+        css: true,
+        js: true,
         preview: false
       };
 
-      // ========== THEME MANAGEMENT ==========
-      function setTheme(isDark) {
-        document.body.classList.toggle('dark', isDark);
-        themeLabel.textContent = isDark ? 'Dark' : 'Light';
+      // ========== SKIN / THEME ==========
+      function setSkin(skin) {
+        document.body.classList.remove('skin-midnight', 'skin-dark', 'skin-light', 'skin-darkgrey');
+        document.body.classList.add('skin-' + skin);
+        skinOptions.querySelectorAll('.skin-option').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.skin === skin);
+        });
+        const isLight = skin === 'light';
+        themeLabel.textContent = isLight ? 'Light' : 'Dark';
         const icon = themeToggle.querySelector('i');
-        icon.className = isDark ? 'fas fa-moon' : 'fas fa-sun';
+        icon.className = isLight ? 'fas fa-sun' : 'fas fa-moon';
       }
 
-      // DEFAULT: DARK MODE
-      setTheme(true);
+      setSkin('midnight');
 
       themeToggle.addEventListener('click', () => {
-        const isDark = document.body.classList.contains('dark');
-        setTheme(!isDark);
+        const currentSkin = Array.from(document.body.classList)
+          .find(c => c.startsWith('skin-'))?.replace('skin-', '') || 'midnight';
+        setSkin(currentSkin === 'light' ? 'midnight' : 'light');
       });
 
-      // ========== COMPILE / PREVIEW (FIXED) ==========
-      // The bug: the compiler was injecting <style> and <script> into the
-      // HTML input, which could conflict with the preview's own theme
-      // (dark/light mode of the outer page). The fix is to NOT rely on
-      // document.body classes inside the preview. We now isolate the
-      // preview by using an iframe with srcdoc and never injecting
-      // any outer theme styles into it. The preview's own CSS/JS is
-      // completely independent.
+      skinOptions.addEventListener('click', (e) => {
+        const btn = e.target.closest('.skin-option');
+        if (!btn) return;
+        setSkin(btn.dataset.skin);
+      });
+
+      // ========== AUTO RUN ==========
+      function updateAutoRunUI() {
+        autoRunToggle.classList.toggle('on', autoRunEnabled);
+      }
+
+      function scheduleAutoRun() {
+        if (!autoRunEnabled) return;
+        if (autoRunTimer) clearTimeout(autoRunTimer);
+        autoRunTimer = setTimeout(() => {
+          updatePreview();
+        }, 350);
+      }
+
+      autoRunToggle.addEventListener('click', () => {
+        autoRunEnabled = !autoRunEnabled;
+        updateAutoRunUI();
+        if (autoRunEnabled) {
+          updatePreview();
+        } else {
+          if (autoRunTimer) { clearTimeout(autoRunTimer); autoRunTimer = null; }
+        }
+      });
+
+      updateAutoRunUI();
+
+      [htmlEditor, cssEditor, jsEditor].forEach(editor => {
+        editor.addEventListener('input', scheduleAutoRun);
+      });
+
+      // ========== COMPILE / PREVIEW ==========
       function updatePreview() {
         const htmlVal = htmlEditor.value;
         const cssVal = cssEditor.value;
@@ -810,8 +1043,6 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
 </html>`;
         }
 
-        // IMPORTANT: Do NOT include any outer theme variables.
-        // The preview is fully isolated.
         previewFrame.srcdoc = combined;
       }
 
@@ -900,21 +1131,37 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
         }
       }
 
+      // SINGLE, AUTHORITATIVE toggle function.
+      // When expanding, clear inline flex/width/height so the panel
+      // can be resized freely afterward.
       function togglePanelCollapse(panelName) {
         const panel = getPanelElement(panelName);
         if (!panel) return;
-        const isCollapsed = panel.classList.toggle('collapsed');
-        collapsedPanels[panelName] = isCollapsed;
-        updateCollapseButton(panelName, isCollapsed);
+
+        const willExpand = panel.classList.contains('collapsed');
+        panel.classList.toggle('collapsed');
+        collapsedPanels[panelName] = !willExpand;
+
+        // Clear inline sizing when expanding so resizer works cleanly
+        if (willExpand) {
+          panel.style.flex = '';
+          panel.style.width = '';
+          panel.style.height = '';
+        }
+
+        updateCollapseButton(panelName, !willExpand);
         updateResizersVisibility();
+
+        // Let the iframe recalc after preview expands
         setTimeout(() => {
-          if (panelName === 'preview' && !isCollapsed) {
+          if (panelName === 'preview' && willExpand) {
             previewFrame.style.height = '99.9%';
             setTimeout(() => { previewFrame.style.height = '100%'; }, 10);
           }
         }, 50);
       }
 
+      // ONE binding per button. No duplicates.
       document.querySelectorAll('.collapse-btn').forEach(btn => {
         btn.addEventListener('click', function(e) {
           e.stopPropagation();
@@ -972,6 +1219,16 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
         }
       }
 
+      function clearInlineSizes() {
+        [htmlPanel, cssPanel, jsPanel, previewPanel].forEach(p => {
+          if (!p.classList.contains('collapsed')) {
+            p.style.flex = '';
+            p.style.width = '';
+            p.style.height = '';
+          }
+        });
+      }
+
       function setLayout(mode) {
         currentLayout = mode;
         layout.classList.remove('vertical', 'horizontal');
@@ -980,12 +1237,15 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
         layoutVerticalBtn.classList.toggle('active', mode === 'vertical');
         layoutHorizontalBtn.classList.toggle('active', mode === 'horizontal');
 
+        clearInlineSizes();
+
         if (mode === 'vertical') {
           layout.classList.remove('preview-left');
           previewSwapped = false;
           if (!collapsedPanels.preview) {
             previewPanel.style.width = '420px';
             previewPanel.style.height = '';
+            previewPanel.style.flex = '';
           }
         } else {
           layout.classList.remove('preview-top');
@@ -993,6 +1253,7 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
           if (!collapsedPanels.preview) {
             previewPanel.style.height = '320px';
             previewPanel.style.width = '';
+            previewPanel.style.flex = '';
           }
         }
 
@@ -1003,6 +1264,7 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
       }
 
       function swapPreviewPosition() {
+        clearInlineSizes();
         if (currentLayout === 'vertical') {
           layout.classList.toggle('preview-left');
           previewSwapped = layout.classList.contains('preview-left');
@@ -1015,48 +1277,53 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
         updateResizersVisibility();
       }
 
-      // ========== RESIZER LOGIC (FULLY ADJUSTABLE) ==========
-      // Helper to get the flex-basis of a panel (in px).
-      // Since panels use flex:1, we need to convert to flex-basis
-      // and set flex-grow:0 so the resizer actually works.
-      function makePanelResizable(panel) {
-        // Remove flex:1 behavior by setting flex to 0 0 auto.
-        // We'll store the size in a data attribute.
-        panel.style.flex = '0 0 auto';
-      }
+      // ========== RESIZER LOGIC ==========
+      // Direction rule: the panel that is "first" in the layout order
+      // (left in horizontal row, top in vertical stack) GROWS when the
+      // divider moves toward the second panel (right/down).
+      // For the preview resizer, we compute a sign based on whether the
+      // preview is first or second.
 
-      // For preview resizer
       function initPreviewResizer() {
         if (resizerPreview.dataset.resizerInit === 'true') return;
         resizerPreview.dataset.resizerInit = 'true';
 
         resizerPreview.addEventListener('mousedown', function(e) {
           e.preventDefault();
-          const direction = currentLayout === 'vertical' ? 'col' : 'row';
+          const isVertical = currentLayout === 'vertical';
+          const direction = isVertical ? 'col' : 'row';
           const startPos = direction === 'col' ? e.clientX : e.clientY;
           const startSize = direction === 'col' ? previewPanel.offsetWidth : previewPanel.offsetHeight;
-          const isPreviewFirst = (currentLayout === 'vertical' && layout.classList.contains('preview-left')) ||
-                                 (currentLayout === 'horizontal' && layout.classList.contains('preview-top'));
 
-          // Make preview panel resizable
+          const isPreviewFirst =
+            (isVertical && layout.classList.contains('preview-left')) ||
+            (!isVertical && layout.classList.contains('preview-top'));
+
+          // Preview first  -> +delta grows it (divider moves toward editors).
+          // Preview second -> -delta grows it (divider moves away from preview).
+          const sign = isPreviewFirst ? 1 : -1;
+
           previewPanel.style.flex = '0 0 auto';
 
           function onMouseMove(ev) {
             const currentPos = direction === 'col' ? ev.clientX : ev.clientY;
-            let delta = currentPos - startPos;
-            if (isPreviewFirst) delta = -delta;
-
+            const delta = (currentPos - startPos) * sign;
             let newSize = startSize + delta;
+
             const min = 30;
-            const max = direction === 'col' ? window.innerWidth - 100 : window.innerHeight - 100;
+            const max = direction === 'col'
+              ? window.innerWidth - 100
+              : window.innerHeight - 100;
             newSize = Math.max(min, Math.min(max, newSize));
 
             if (direction === 'col') {
               previewPanel.style.width = newSize + 'px';
               previewPanel.style.flex = `0 0 ${newSize}px`;
+              previewPanel.style.height = '';
             } else {
               previewPanel.style.height = newSize + 'px';
               previewPanel.style.flex = `0 0 ${newSize}px`;
+              previewPanel.style.width = '';
             }
           }
 
@@ -1069,7 +1336,6 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
         });
       }
 
-      // For editor resizers
       function setupEditorResizer(resizer, leftPanel, rightPanel) {
         if (resizer.dataset.resizerInit === 'true') return;
         resizer.dataset.resizerInit = 'true';
@@ -1081,25 +1347,31 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
           const startPos = direction === 'col' ? e.clientX : e.clientY;
           const startSize = direction === 'col' ? leftPanel.offsetWidth : leftPanel.offsetHeight;
 
-          // Make left panel resizable
+          // Left/top panel always grows when divider moves right/down.
+          const sign = 1;
+
           leftPanel.style.flex = '0 0 auto';
           rightPanel.style.flex = '1 1 0';
 
           function onMouseMove(ev) {
             const currentPos = direction === 'col' ? ev.clientX : ev.clientY;
-            let delta = currentPos - startPos;
-
+            const delta = (currentPos - startPos) * sign;
             let newSize = startSize + delta;
+
             const min = 30;
-            const max = direction === 'col' ? window.innerWidth - 100 : window.innerHeight - 100;
+            const max = direction === 'col'
+              ? window.innerWidth - 100
+              : window.innerHeight - 100;
             newSize = Math.max(min, Math.min(max, newSize));
 
             if (direction === 'col') {
               leftPanel.style.width = newSize + 'px';
               leftPanel.style.flex = `0 0 ${newSize}px`;
+              leftPanel.style.height = '';
             } else {
               leftPanel.style.height = newSize + 'px';
               leftPanel.style.flex = `0 0 ${newSize}px`;
+              leftPanel.style.width = '';
             }
           }
 
@@ -1213,21 +1485,24 @@ document.body.style.backgroundColor = '#f0f4fa';</textarea>
       updateResizerStyles();
       updateResizersVisibility();
 
-      // Set initial preview size
+      // Initial preview size
       previewPanel.style.width = '420px';
       previewPanel.style.height = '';
+      previewPanel.style.flex = '';
 
-      // Apply initial collapsed state to CSS and JS panels
+      // Ensure CSS and JS start collapsed and buttons reflect that
       cssPanel.classList.add('collapsed');
       jsPanel.classList.add('collapsed');
+      collapsedPanels.css = true;
+      collapsedPanels.js = true;
       updateCollapseButton('css', true);
       updateCollapseButton('js', true);
       updateResizersVisibility();
 
-      // Initial preview (hello world from HTML)
+      // Initial preview
       updatePreview();
 
-      // Event listeners
+      // Toolbar listeners
       runBtn.addEventListener('click', runCode);
       resetBtn.addEventListener('click', openResetModal);
       layoutVerticalBtn.addEventListener('click', () => setLayout('vertical'));
